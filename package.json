@@ -1,7 +1,7 @@
 {
   "name": "dsh-decompression-shield",
   "version": "0.1.0",
-  "description": "Zero-token decompression bomb & amplification DoS auditor for JS/TS and Python: flags unbounded zlib gunzipSync/decompress calls, streaming gunzip/brotli pipelines without byte budgets, zip archive extractors ignoring uncompressed sizes/ratios, HTTP clients with unbounded auto-decompression, and unguarded image pixel flood decoders, plus a bounded stream/buffer guard generator.",
+  "description": "Zero-token decompression bomb & amplification DoS auditor for JS/TS and Python: flags unbounded zlib gunzipSync/decompress, streaming gunzip/brotli without byte budgets, zip extractors ignoring uncompressed ratios, unbounded HTTP auto-decompress, and pixel-flood image decoders, plus a stream guard.",
   "type": "module",
   "main": "./index.mjs",
   "exports": {
